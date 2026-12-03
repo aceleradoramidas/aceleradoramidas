@@ -1,12 +1,6 @@
 <div align="center">
 
-<a href="https://aceleradoramidas.com.br">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img alt="Aceleradora Midas — aceleradora de startups de IA no Brasil" src="./assets/hero-light.svg" width="100%">
-  </picture>
-</a>
+<a href="https://aceleradoramidas.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img alt="Aceleradora Midas — aceleradora de startups de IA no Brasil" src="./assets/hero-light.svg" width="100%"></picture></a>
 
 ### Sua startup de IA acelerada com mentoria, R$ 300 mil em benefícios e oportunidades.
 
@@ -70,21 +64,7 @@ A aceleradora oficial parceira do **Google for Startups** (Top Tier) e do **NVID
 
 ### Pronto para acelerar sua startup?
 
-<a href="https://aceleradoramidas.com.br">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-consultor-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-consultor-light.svg">
-    <img alt="Falar com um consultor" src="./assets/btn-consultor-light.svg" height="44">
-  </picture>
-</a>
-&nbsp;
-<a href="https://aceleradoramidas.com.br">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/btn-site-light.svg">
-    <img alt="aceleradoramidas.com.br" src="./assets/btn-site-light.svg" height="44">
-  </picture>
-</a>
+<a href="https://aceleradoramidas.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-consultor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-consultor-light.svg"><img alt="Falar com um consultor" src="./assets/btn-consultor-light.svg" height="44"></picture></a>&nbsp;&nbsp;<a href="https://aceleradoramidas.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-site-light.svg"><img alt="aceleradoramidas.com.br" src="./assets/btn-site-light.svg" height="44"></picture></a>
 
 <br><br>
 
